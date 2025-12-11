@@ -51,3 +51,7 @@ def encode(x, other):
         for frame in (x, other):
             frame[col] = pd.Categorical(frame[col], categories=levels).codes
     return x, other
+
+
+def enrich(x):
+    return x.assign(pulse_pressure=x.systolic_bp-x.diastolic_bp, lipid_ratio=x.ldl_cholesterol/x.hdl_cholesterol.clip(lower=1))
