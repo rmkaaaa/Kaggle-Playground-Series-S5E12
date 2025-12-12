@@ -55,3 +55,9 @@ def encode(x, other):
 
 def enrich(x):
     return x.assign(pulse_pressure=x.systolic_bp-x.diastolic_bp, lipid_ratio=x.ldl_cholesterol/x.hdl_cholesterol.clip(lower=1))
+
+
+def reference():
+    if METRIC == "rmse":
+        return DummyRegressor()
+    return DummyClassifier(strategy="prior")
