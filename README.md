@@ -15,4 +15,6 @@ The extended model adds `pulse_pressure=x.systolic_bp-x.diastolic_bp, lipid_rati
 | boost | 0.7174798 |
 | extended | 0.7179262 |
 
+The lipid ratio and pulse pressure give a small gain on this synthetic benchmark. Clinical validity is untested.
+
 Git author and committer dates were reconstructed retrospectively to reflect a 2025 study schedule.
